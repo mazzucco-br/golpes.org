@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Share2, AlertTriangle, Shield, CheckCircle, ExternalLink } from 'lucide-react';
 import { golpesData } from '../data/golpes';
+import { EmAltaBadge } from './EmAltaBadge';
 
 export const GolpeDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -87,12 +88,13 @@ export const GolpeDetail: React.FC = () => {
         {/* Main Content */}
         <div className="bg-white rounded-lg shadow-lg overflow-hidden">
           {/* Image */}
-          <div className="aspect-w-16 aspect-h-9">
+          <div className="aspect-w-16 aspect-h-9 relative">
             <img
               src={golpe.img}
               alt={golpe.title}
               className="w-full h-64 sm:h-80 object-cover"
             />
+            {golpe.emAlta && <EmAltaBadge className="absolute top-4 left-4 text-sm" />}
           </div>
 
           <div className="p-8">

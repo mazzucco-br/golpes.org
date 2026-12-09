@@ -9,12 +9,15 @@ export interface Golpe {
   description: string;
   img: string;
   steps: GolpeStep[];
+  /** Marque como true o golpe que está mais comum no momento: ganha o selo "Em alta" e vem primeiro no carrossel da home. */
+  emAlta?: boolean;
 }
 
 export const golpesData: Golpe[] = [
   {
     id: "pix-falso",
     title: "Golpe do PIX Falso",
+    emAlta: true,
     description: "Criminosos usam o Pix porque a transferência é instantânea e difícil de reverter. Os truques mais comuns são o falso “bug do Pix”, que promete devolver em dobro qualquer valor enviado para uma chave; comprovantes de Pix falsos enviados a vendedores; pedidos de dinheiro feitos por contas clonadas de amigos e parentes; e cobranças falsas por QR Code. Em todos os casos, o dinheiro vai direto para contas controladas pelos golpistas ou por “laranjas”.",
     img: "/images/golpes/pix-falso.jpg",
     steps: [
@@ -642,3 +645,6 @@ export const golpesData: Golpe[] = [
     ]
   }
 ];
+
+/** Golpes marcados como "em alta", na ordem do catálogo. */
+export const golpesEmAlta = golpesData.filter((golpe) => golpe.emAlta);
