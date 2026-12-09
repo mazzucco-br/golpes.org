@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { AlertTriangle, Search, FileText, Shield, ShieldCheck, LifeBuoy, TrendingUp } from 'lucide-react';
-import { golpesData } from '../data/golpes';
+import { golpesData, golpesEmAlta } from '../data/golpes';
+import { GolpesCarousel } from './GolpesCarousel';
 
 const countTips = (stepTitle: string) =>
   golpesData.reduce(
@@ -19,6 +20,7 @@ export const HomePage: React.FC = () => {
     { label: 'Dicas de Prevenção', value: countTips('Como Prevenir?'), icon: ShieldCheck },
     { label: 'Orientações para Vítimas', value: countTips('O que Fazer?'), icon: LifeBuoy },
   ];
+  const emAlta = golpesEmAlta[0];
 
   return (
     <>
@@ -55,6 +57,8 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      <GolpesCarousel />
+
       {/* Stats Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -80,16 +84,23 @@ export const HomePage: React.FC = () => {
                 <h3 className="text-2xl font-bold text-red-800 mb-4">
                   Alerta: Golpes em Alta
                 </h3>
-                <p className="text-red-700 text-lg mb-6">
-                  Nos últimos meses, observamos um aumento significativo em golpes relacionados ao PIX, 
-                  WhatsApp clonado e falsas promoções online. Mantenha-se sempre alerta!
-                </p>
+                {emAlta ? (
+                  <p className="text-red-700 text-lg mb-6">
+                    O golpe mais comum no momento é o <strong>{emAlta.title}</strong>. Veja como
+                    ele funciona e o que fazer para não cair nele. Mantenha-se sempre alerta!
+                  </p>
+                ) : (
+                  <p className="text-red-700 text-lg mb-6">
+                    Golpes com PIX, WhatsApp clonado e falsas promoções online seguem entre os
+                    mais comuns. Mantenha-se sempre alerta!
+                  </p>
+                )}
                 <Link 
-                  to="/pesquisar" 
+                  to={emAlta ? `/golpe/${emAlta.id}` : '/pesquisar'}
                   className="inline-flex items-center space-x-2 bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors"
                 >
                   <TrendingUp className="h-5 w-5" />
-                  <span>Ver Golpes em Alta</span>
+                  <span>{emAlta ? 'Ver o golpe em alta' : 'Ver golpes'}</span>
                 </Link>
               </div>
             </div>

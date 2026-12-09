@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, AlertTriangle, Eye, Filter, X } from 'lucide-react';
 import { golpesData } from '../data/golpes';
+import { EmAltaBadge } from './EmAltaBadge';
 
 export const SearchGolpes: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -112,12 +113,13 @@ export const SearchGolpes: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredGolpes.map((golpe) => (
               <div key={golpe.id} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="aspect-w-16 aspect-h-9">
+                <div className="aspect-w-16 aspect-h-9 relative">
                   <img
                     src={golpe.img}
                     alt={golpe.title}
                     className="w-full h-48 object-cover"
                   />
+                  {golpe.emAlta && <EmAltaBadge className="absolute top-3 left-3" />}
                 </div>
                 
                 <div className="p-6">
