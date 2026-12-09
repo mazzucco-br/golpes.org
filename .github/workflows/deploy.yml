@@ -34,6 +34,10 @@ jobs:
       - name: Build
         run: npm run build
 
+      # BrowserRouter: let Pages serve the app for direct links like /golpe/...
+      - name: SPA fallback
+        run: cp dist/index.html dist/404.html
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
