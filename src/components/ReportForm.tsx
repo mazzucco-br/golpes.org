@@ -1,34 +1,65 @@
 import React, { useState } from 'react';
-import { FileText, Upload, Check, AlertCircle } from 'lucide-react';
+import { FileText, Check, AlertCircle, Loader2 } from 'lucide-react';
+import { GOOGLE_FORM, CATEGORIAS } from '../config/googleForm';
+
+const emptyForm = {
+  name: '',
+  email: '',
+  title: '',
+  description: '',
+  category: '',
+  anonymous: false
+};
 
 export const ReportForm: React.FC = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    title: '',
-    description: '',
-    category: '',
-    anonymous: false
-  });
+  const [isSending, setIsSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [honeypot, setHoneypot] = useState('');
+  const [formData, setFormData] = useState(emptyForm);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Simulate form submission
-    setIsSubmitted(true);
-    
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setIsSubmitted(false);
-      setFormData({
-        name: '',
-        email: '',
-        title: '',
-        description: '',
-        category: '',
-        anonymous: false
+    setError(null);
+
+    if (!GOOGLE_FORM.formId) {
+      setError('O envio de denúncias ainda não está configurado. Tente novamente mais tarde.');
+      return;
+    }
+    // Campo anti-spam preenchido: finge sucesso e não envia.
+    if (honeypot) {
+      setIsSubmitted(true);
+      return;
+    }
+
+    const { entries } = GOOGLE_FORM;
+    const body = new URLSearchParams();
+    const categoria = CATEGORIAS.find(c => c.value === formData.category)?.label ?? 'Outros';
+    body.append(entries.categoria, categoria);
+    body.append(entries.titulo, formData.title);
+    body.append(entries.descricao, formData.description);
+    body.append(entries.anonima, formData.anonymous ? 'Sim' : 'Não');
+    if (!formData.anonymous) {
+      if (formData.name) body.append(entries.nome, formData.name);
+      if (formData.email) body.append(entries.email, formData.email);
+    }
+
+    setIsSending(true);
+    try {
+      // O Google Forms não libera CORS: o envio sai, mas a resposta é opaca.
+      // Só dá para detectar falha de rede, não erro de validação do Forms.
+      await fetch(`https://docs.google.com/forms/d/e/${GOOGLE_FORM.formId}/formResponse`, {
+        method: 'POST',
+        mode: 'no-cors',
+        body
       });
-    }, 3000);
+      setIsSubmitted(true);
+      setFormData(emptyForm);
+    } catch {
+      setError('Não foi possível enviar sua denúncia agora. Verifique sua conexão e tente novamente.');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -57,6 +88,13 @@ export const ReportForm: React.FC = () => {
               um boletim de ocorrência na delegacia mais próxima.
             </p>
           </div>
+          <button
+            type="button"
+            onClick={() => setIsSubmitted(false)}
+            className="mt-6 text-yellow-700 font-semibold hover:underline"
+          >
+            Enviar outra denúncia
+          </button>
         </div>
       </div>
     );
@@ -163,14 +201,9 @@ export const ReportForm: React.FC = () => {
                 className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent"
               >
                 <option value="">Selecione uma categoria</option>
-                <option value="pix">PIX / Transferências</option>
-                <option value="whatsapp">WhatsApp / Redes Sociais</option>
-                <option value="cartao">Cartão de Crédito/Débito</option>
-                <option value="romance">Romance Virtual</option>
-                <option value="sequestro">Falso Sequestro</option>
-                <option value="phishing">Phishing / Sites Falsos</option>
-                <option value="telefone">Golpes por Telefone</option>
-                <option value="outros">Outros</option>
+                {CATEGORIAS.map(c => (
+                  <option key={c.value} value={c.value}>{c.label}</option>
+                ))}
               </select>
             </div>
 
@@ -209,42 +242,38 @@ export const ReportForm: React.FC = () => {
               </p>
             </div>
 
-            {/* File Upload */}
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
-                Anexar Evidências (opcional)
-              </label>
-              <div className="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-yellow-400 transition-colors">
-                <Upload className="h-8 w-8 text-gray-400 mx-auto mb-2" />
-                <p className="text-sm text-gray-600 mb-2">
-                  Clique para selecionar arquivos ou arraste até aqui
-                </p>
-                <p className="text-xs text-gray-500">
-                  Formatos aceitos: JPG, PNG, PDF (máximo 5MB)
-                </p>
+            {/* Honeypot anti-spam: invisível para pessoas */}
+            <input
+              type="text"
+              name="_gotcha"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+              tabIndex={-1}
+              autoComplete="off"
+              className="hidden"
+              aria-hidden="true"
+            />
+
+            {error && (
+              <div className="bg-red-50 border border-red-200 rounded-lg p-4 text-sm text-red-800" role="alert">
+                {error}
               </div>
-            </div>
+            )}
 
             {/* Submit Button */}
             <div className="flex flex-col sm:flex-row gap-4 pt-6">
               <button
                 type="submit"
-                className="flex-1 bg-yellow-500 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition-colors flex items-center justify-center space-x-2"
+                disabled={isSending}
+                className="flex-1 bg-yellow-500 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition-colors flex items-center justify-center space-x-2 disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                <FileText className="h-5 w-5" />
-                <span>Enviar Denúncia</span>
+                {isSending ? <Loader2 className="h-5 w-5 animate-spin" /> : <FileText className="h-5 w-5" />}
+                <span>{isSending ? 'Enviando...' : 'Enviar Denúncia'}</span>
               </button>
               
               <button
                 type="button"
-                onClick={() => setFormData({
-                  name: '',
-                  email: '',
-                  title: '',
-                  description: '',
-                  category: '',
-                  anonymous: false
-                })}
+                onClick={() => setFormData(emptyForm)}
                 className="px-6 py-3 border border-gray-300 text-gray-700 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
               >
                 Limpar Formulário
