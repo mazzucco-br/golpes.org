@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Share2, AlertTriangle, Shield, CheckCircle, ExternalLink } from 'lucide-react';
 import { golpesData } from '../data/golpes';
@@ -7,6 +7,14 @@ import { EmAltaBadge } from './EmAltaBadge';
 export const GolpeDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const golpe = golpesData.find(g => g.id === id);
+
+  // O título da aba acompanha o golpe; ao sair, volta ao título padrão do site.
+  useEffect(() => {
+    if (!golpe) return;
+    const anterior = document.title;
+    document.title = `${golpe.title} | golpes.org`;
+    return () => { document.title = anterior.includes(golpe.title) ? 'Golpes.org - Portal de Denúncia de Golpes' : anterior; };
+  }, [golpe]);
 
   if (!golpe) {
     return (
