@@ -16,7 +16,7 @@ export const golpesData: Golpe[] = [
     id: "pix-falso",
     title: "Golpe do PIX Falso",
     description: "Criminosos usam o Pix porque a transferência é instantânea e difícil de reverter. Os truques mais comuns são o falso “bug do Pix”, que promete devolver em dobro qualquer valor enviado para uma chave; comprovantes de Pix falsos enviados a vendedores; pedidos de dinheiro feitos por contas clonadas de amigos e parentes; e cobranças falsas por QR Code. Em todos os casos, o dinheiro vai direto para contas controladas pelos golpistas ou por “laranjas”.",
-    img: "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/pix-falso.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -44,7 +44,7 @@ export const golpesData: Golpe[] = [
     id: "whatsapp-clonado",
     title: "Golpe do WhatsApp Clonado",
     description: "Golpistas tomam o controle da conta de WhatsApp da vítima para pedir dinheiro aos contatos dela. O número costuma ser obtido em anúncios de sites de compra e venda ou em redes sociais. O criminoso se passa por funcionário da plataforma, de uma empresa ou do próprio WhatsApp e, com alguma desculpa (confirmar o anúncio, atualizar cadastro, evitar bloqueio), pede o código de 6 dígitos que chega por SMS. Esse código é a verificação do WhatsApp: ao repassá-lo, a vítima perde a conta, e o golpista passa a pedir dinheiro “emprestado” aos amigos e familiares dela.",
-    img: "https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-147413.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/whatsapp-clonado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -72,7 +72,7 @@ export const golpesData: Golpe[] = [
     id: "whatsapp-perfil-falso",
     title: "Golpe do WhatsApp com Foto Falsa",
     description: "Diferente da clonagem, aqui o golpista não invade a conta: ele cria um novo número de WhatsApp usando a foto e o nome da vítima, geralmente copiados do próprio WhatsApp ou de redes sociais. Depois, manda mensagem para amigos e parentes dizendo que trocou de número e, pouco depois, pede dinheiro para pagar uma conta urgente, quase sempre em nome de outra pessoa.",
-    img: "https://images.pexels.com/photos/46924/pexels-photo-46924.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/whatsapp-perfil-falso.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -98,7 +98,7 @@ export const golpesData: Golpe[] = [
     id: "falso-sequestro",
     title: "Golpe do Falso Sequestro",
     description: "Criminosos ligam, muitas vezes de dentro de presídios, dizendo ter sequestrado um parente. Às vezes uma voz chorando se passa pelo familiar, e hoje também há casos com voz imitada por inteligência artificial a partir de vídeos publicados nas redes. Assustada, a vítima acaba falando nomes e detalhes que tornam a história mais convincente. Os golpistas exigem Pix ou depósito imediato e mantêm a pessoa na linha para que ela não consiga falar com o familiar. Em algumas versões, também ligam para o “sequestrado” e o convencem a se esconder e desligar o celular, para que pareça mesmo desaparecido.",
-    img: "https://images.pexels.com/photos/33999/man-person-cute-young.jpg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-sequestro.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -126,7 +126,7 @@ export const golpesData: Golpe[] = [
     id: "cartao-clonado",
     title: "Golpe do Cartão Clonado",
     description: "Fraudadores copiam dados do cartão com dispositivos instalados em caixas eletrônicos, maquininhas adulteradas, sites falsos ou vazamentos de dados. Com essas informações, fazem compras online e saques indevidos em nome da vítima.",
-    img: "https://images.pexels.com/photos/164527/pexels-photo-164527.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/cartao-clonado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -153,7 +153,7 @@ export const golpesData: Golpe[] = [
     id: "romance-virtual",
     title: "Golpe do Romance Virtual",
     description: "Criminosos criam perfis falsos em redes sociais e aplicativos de relacionamento, normalmente com fotos de pessoas atraentes e histórias de quem mora ou trabalha no exterior. Depois de semanas de conversa e declarações de amor, surge o pedido de dinheiro: uma emergência médica, uma passagem para vir ao Brasil ou um “presente” com joias e dinheiro que teria ficado preso na alfândega e só seria liberado mediante pagamento de taxas. Há também casos que evoluem para falsos investimentos em criptomoedas ou para ameaças e extorsão.",
-    img: "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/romance-virtual.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -181,7 +181,7 @@ export const golpesData: Golpe[] = [
     id: "phishing",
     title: "Golpe do Phishing e dos Links Falsos",
     description: "Phishing é a fraude em que golpistas se passam por bancos, lojas, órgãos do governo, empresas de entrega ou serviços conhecidos para roubar dados como senhas, números de cartão e CPF. As mensagens chegam por e-mail, SMS, WhatsApp, redes sociais ou anúncios patrocinados em buscadores e sempre criam urgência: conta que será bloqueada, compra não reconhecida, encomenda retida, multa, pontos que vão expirar, prêmio ou benefício a receber. O link leva a um site que imita o original e captura tudo o que é digitado, ou instala um aplicativo malicioso no celular.",
-    img: "https://images.pexels.com/photos/30885916/pexels-photo-30885916.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/phishing.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -210,7 +210,7 @@ export const golpesData: Golpe[] = [
     id: "falsa-central-banco",
     title: "Golpe da Falsa Central do Banco",
     description: "O golpista liga, envia SMS ou mensagem se passando pela central de atendimento ou pelo setor de segurança do banco, avisando sobre uma compra suspeita ou um problema na conta. Muitas vezes o número que aparece na tela parece ser o do banco. Para “resolver”, ele pede senhas, códigos, que a vítima instale um aplicativo de acesso remoto, acesse um site falso ou faça um Pix para uma “conta segura”. Com isso, os criminosos esvaziam a conta.",
-    img: "https://images.pexels.com/photos/9985565/pexels-photo-9985565.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falsa-central-banco.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -236,7 +236,7 @@ export const golpesData: Golpe[] = [
     id: "troca-de-cartao",
     title: "Golpe da Troca do Cartão (Falso Motoboy)",
     description: "Criminosos ligam fingindo ser do banco e falam sobre uma compra suspeita no cartão. Para parecer legítimo, pedem que a vítima ligue para o número do verso do cartão, mas mantêm a linha ocupada e simulam o atendimento, com música de espera e tudo. Durante a falsa ligação, conseguem a senha e avisam que um funcionário ou motoboy vai buscar o cartão “para perícia”. Com o cartão e a senha em mãos, fazem compras e saques.",
-    img: "https://images.pexels.com/photos/5750230/pexels-photo-5750230.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/troca-de-cartao.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -262,7 +262,7 @@ export const golpesData: Golpe[] = [
     id: "falso-emprestimo",
     title: "Golpe do Falso Empréstimo",
     description: "Golpistas anunciam crédito fácil em redes sociais, sites e mensagens, muitas vezes usando o nome e a marca de bancos e financeiras conhecidas, com promessas de aprovação sem consulta ao SPC/Serasa. Depois do contato, exigem um pagamento antecipado para liberar o dinheiro: taxa de cadastro, seguro, IOF ou “comprovação de renda”. Novas cobranças surgem até a vítima perceber que o empréstimo nunca vai sair.",
-    img: "https://images.pexels.com/photos/5912592/pexels-photo-5912592.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-emprestimo.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -288,7 +288,7 @@ export const golpesData: Golpe[] = [
     id: "falso-intermediador",
     title: "Golpe do Falso Intermediador de Vendas",
     description: "O golpista copia o anúncio de alguém que está vendendo um bem (geralmente um carro) e publica um anúncio falso com preço mais baixo. Ao vendedor verdadeiro, diz que vai comprar o bem para quitar uma dívida com um parente ou sócio e pede que não se fale de valores na hora da visita. Ao comprador, conta outra história e também pede silêncio, prometendo um desconto. O comprador vê o bem, paga numa conta indicada pelo golpista e, na hora de transferir o documento, as duas vítimas descobrem que o dinheiro sumiu.",
-    img: "https://images.pexels.com/photos/6237886/pexels-photo-6237886.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-intermediador.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -314,7 +314,7 @@ export const golpesData: Golpe[] = [
     id: "falso-leilao",
     title: "Golpe do Falso Site de Leilão",
     description: "Criminosos criam sites falsos de leilão de veículos e imóveis que copiam a aparência de leiloeiros reais e usam marcas do Detran, de tribunais e de bancos para parecer oficiais. Os lances são muito abaixo do mercado, a negociação passa para o WhatsApp e o pagamento é pedido por Pix ou boleto em conta de terceiros. O bem, claro, não existe.",
-    img: "https://images.pexels.com/photos/14973610/pexels-photo-14973610.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-leilao.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -339,7 +339,7 @@ export const golpesData: Golpe[] = [
     id: "propagandas-falsas-facebook",
     title: "Golpe dos Anúncios Falsos no Facebook e Instagram",
     description: "Golpistas pagam anúncios no Facebook e no Instagram usando nomes, logotipos e até vídeos de lojas e famosos, muitas vezes manipulados com inteligência artificial. As ofertas são irresistíveis: produtos com até 90% de desconto, “queima de estoque” ou kits grátis pagando só o frete. O link leva a uma loja falsa, parecida com a original, que fica com o pagamento e com os dados do cartão. O produto nunca chega.",
-    img: "https://images.pexels.com/photos/7661069/pexels-photo-7661069.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/propagandas-falsas-facebook.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -366,7 +366,7 @@ export const golpesData: Golpe[] = [
     id: "instagram-promocao-falsa",
     title: "Golpe da Promoção Falsa no Instagram",
     description: "Golpistas criam perfis que copiam lojas e marcas conhecidas, com as mesmas fotos e textos e nomes parecidos, muitas vezes com termos como “promo”, “mkt” ou “oficial”. Depois, anunciam sorteios ou promoções nos stories e pedem que os seguidores cliquem no link da bio para participar. O cadastro serve para roubar dados pessoais e bancários, ou para cobrar uma “taxa de envio” do prêmio.",
-    img: "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/instagram-promocao-falsa.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -392,7 +392,7 @@ export const golpesData: Golpe[] = [
     id: "instagram-perfil-hackeado",
     title: "Golpe do Perfil Hackeado no Instagram",
     description: "Golpistas criam um perfil novo com o nome e as fotos de uma pessoa real, copiando posts e legendas, e seguem os mesmos amigos. Em seguida, publicam que a conta original foi hackeada e que a pessoa perdeu acesso a redes sociais e ao banco. Quando amigos demonstram solidariedade, recebem mensagem direta pedindo um valor pequeno, “só até resolver”, por Pix. A conta original nunca foi invadida: é só a desculpa para o pedido de dinheiro.",
-    img: "https://images.pexels.com/photos/5935783/pexels-photo-5935783.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/instagram-perfil-hackeado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -418,7 +418,7 @@ export const golpesData: Golpe[] = [
     id: "instagram-perfil-da-vitima",
     title: "Golpe das Ofertas Falsas em Perfil Invadido",
     description: "Aqui a conta é realmente invadida, geralmente depois de a vítima clicar em um link falso ou passar um código de verificação. Com o perfil em mãos, o golpista publica stories como se fosse o dono, anunciando itens baratos porque um parente vai se mudar do país, celulares trazidos do exterior, investimentos com lucro garantido, rifas ou vaquinhas. Os seguidores confiam, pagam por Pix e são bloqueados em seguida.",
-    img: "https://images.pexels.com/photos/5198284/pexels-photo-5198284.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/instagram-perfil-da-vitima.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -443,7 +443,7 @@ export const golpesData: Golpe[] = [
     id: "instagram-perfil-verificado",
     title: "Golpe do Selo de Verificação no Instagram",
     description: "Golpistas abordam criadores de conteúdo e pequenas empresas por direct, e-mail ou anúncios, apresentando-se como consultores ou até como funcionários da Meta, e oferecem o selo azul de verificação mediante pagamento ou preenchimento de um cadastro. O objetivo é roubar login e senha da conta ou cobrar valores altos por um serviço que não existe. Em outra versão, enviam um aviso falso de “violação de direitos autorais” com link para uma página que rouba a senha.",
-    img: "https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/instagram-perfil-verificado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -469,7 +469,7 @@ export const golpesData: Golpe[] = [
     id: "falso-emprego",
     title: "Golpe do Falso Emprego",
     description: "Vagas falsas são divulgadas em redes sociais, WhatsApp, Telegram e sites de emprego, muitas vezes usando o nome de empresas conhecidas. Algumas pedem dados pessoais e bancários, usados depois para abrir contas e pedir empréstimos em nome da vítima. Outras cobram taxas de curso, uniforme ou exame. Uma versão muito comum hoje é o “trabalho online”: tarefas simples, como curtir vídeos ou avaliar produtos, pagam alguns reais no início, até que a vítima é convencida a depositar dinheiro para “subir de nível” e não consegue mais sacar.",
-    img: "https://images.pexels.com/photos/38824376/pexels-photo-38824376.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-emprego.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -495,7 +495,7 @@ export const golpesData: Golpe[] = [
     id: "falso-motorista-aplicativo",
     title: "Golpe do Falso Motorista de Aplicativo",
     description: "Criminosos se aproveitam de quem espera uma corrida de aplicativo. Alguns param o carro fingindo ser o motorista chamado, para assaltar ou cometer violência contra o passageiro; houve casos de abuso sexual contra mulheres que entraram no carro errado. Outros golpes envolvem cobranças extras na maquininha, pedidos de pagamento por fora do aplicativo e links falsos que imitam o app para roubar dados do cartão.",
-    img: "https://images.pexels.com/photos/36314234/pexels-photo-36314234.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/falso-motorista-aplicativo.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -522,7 +522,7 @@ export const golpesData: Golpe[] = [
     id: "sextorsao",
     title: "Golpe da Sextorsão (Nudes)",
     description: "Golpistas criam perfis falsos atraentes em redes sociais e aplicativos de namoro e, depois de alguns dias de conversa, trocam fotos íntimas com a vítima ou a convencem a fazer uma videochamada íntima, que é gravada. Em seguida, ameaçam divulgar o material para família, amigos ou colegas de trabalho se não receberem dinheiro. Em outra versão, alguém se passa por pai da “menor de idade” ou por policial, delegado ou advogado, dizendo que há um inquérito que só será arquivado mediante pagamento. Pagar não encerra as ameaças: os pedidos continuam.",
-    img: "https://images.pexels.com/photos/6963096/pexels-photo-6963096.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/sextorsao.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -548,7 +548,7 @@ export const golpesData: Golpe[] = [
     id: "bilhete-premiado",
     title: "Golpe do Bilhete Premiado",
     description: "A vítima, geralmente idosa, é abordada na rua por uma pessoa de aparência humilde que diz ter um bilhete de loteria premiado, mas não poder resgatá-lo por algum motivo. Um segundo golpista, bem vestido, “ouve” a conversa, finge ligar para a Caixa e confirma o prêmio. Os dois convencem a vítima a ficar com o bilhete em troca de uma quantia em dinheiro e a acompanham até o banco para o saque ou a transferência. O bilhete é falso.",
-    img: "https://images.pexels.com/photos/5550130/pexels-photo-5550130.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/bilhete-premiado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -572,7 +572,7 @@ export const golpesData: Golpe[] = [
     id: "parente-carro-quebrado",
     title: "Golpe do Parente com o Carro Quebrado",
     description: "O golpista liga, geralmente à noite, e pergunta: “Oi, tio, sabe quem está falando?”. Se a vítima diz um nome, ele assume aquela identidade. Depois conta que está de viagem perto da cidade e que o carro quebrou ou sofreu um acidente, e pede uma transferência para pagar o mecânico ou o guincho, prometendo devolver no dia seguinte.",
-    img: "https://images.pexels.com/photos/7551605/pexels-photo-7551605.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/parente-carro-quebrado.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -596,7 +596,7 @@ export const golpesData: Golpe[] = [
     id: "deposito-envelope-vazio",
     title: "Golpe do Depósito com Envelope Vazio",
     description: "Em uma venda pela internet, o golpista simula o pagamento com um depósito em envelope vazio no caixa eletrônico e envia o comprovante. O valor aparece como “depósito a confirmar” até ser conferido pelo banco, e nesse meio tempo um motorista de aplicativo busca o produto. Hoje o mesmo truque é feito com comprovantes de Pix falsos ou agendados. Em outra versão, o golpista “deposita a mais” e pede a devolução da diferença por Pix.",
-    img: "https://images.pexels.com/photos/190295/pexels-photo-190295.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/deposito-envelope-vazio.jpg",
     steps: [
       {
         title: "Como Prevenir?",
@@ -620,7 +620,7 @@ export const golpesData: Golpe[] = [
     id: "golpe-do-mecanico",
     title: "Golpe do Mecânico de Rua",
     description: "Um suposto mecânico aborda o motorista no trânsito, no semáforo ou no posto, dizendo que o carro está vazando óleo, com um barulho estranho ou que caiu uma peça. Às vezes, ele mesmo provoca o defeito, como desligar um cabo da bateria ou jogar óleo embaixo do carro. Depois oferece um conserto na hora e cobra um valor muito acima do justo, muitas vezes sem ter feito nada além de religar o que ele mesmo desligou.",
-    img: "https://images.pexels.com/photos/37809545/pexels-photo-37809545.jpeg?auto=compress&cs=tinysrgb&w=800",
+    img: "/images/golpes/golpe-do-mecanico.jpg",
     steps: [
       {
         title: "Como Prevenir?",
