@@ -18,7 +18,7 @@ export const HomePage: React.FC = () => {
   const stats = [
     { label: 'Golpes Catalogados', value: golpesData.length, icon: AlertTriangle },
     { label: 'Dicas de Prevenção', value: countTips('Como Prevenir?'), icon: ShieldCheck },
-    { label: 'Orientações para Vítimas', value: countTips('O que Fazer?'), icon: LifeBuoy },
+    { label: 'Orientações para Vítimas', value: countTips('Como Resolver?'), icon: LifeBuoy },
   ];
   const emAlta = golpesEmAlta[0];
 

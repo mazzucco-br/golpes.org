@@ -168,7 +168,7 @@ Cada golpe contém:
 - ID único
 - Título e descrição
 - Imagem ilustrativa
-- Steps: "Como Prevenir?" e "O que Fazer?"
+- Steps: "Como Prevenir?" e "Como Resolver?"
 
 ## 🚀 Build e Deploy
 
