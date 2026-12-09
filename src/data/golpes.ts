@@ -33,7 +33,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes (o prazo é de até 80 dias, mas quanto antes, maior a chance de haver saldo para bloquear)",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado, com prints, comprovantes, chave Pix e ID da transação",
@@ -60,7 +60,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Reinstale o WhatsApp e faça login com seu número para receber um novo código e derrubar o golpista; repita se necessário",
           "Se não conseguir, peça ajuda ao suporte oficial do WhatsApp (no app, em Configurações > Ajuda) informando que a conta foi roubada",
@@ -87,7 +87,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Denuncie e bloqueie o número falso no próprio WhatsApp (abra a conversa, toque no nome do contato e em “Denunciar”)",
           "Se estão usando seu nome, avise amigos e familiares imediatamente",
@@ -114,7 +114,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Mantenha a calma e desligue; não continue a conversa",
           "Tente falar com o familiar por outros meios, ou peça que outra pessoa ligue enquanto você aguarda",
@@ -142,7 +142,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Bloqueie o cartão imediatamente pelo app ou pela central do banco",
           "Verifique todas as transações e conteste as que não reconhecer",
@@ -169,7 +169,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Pare imediatamente qualquer envio de dinheiro, mesmo diante de ameaças",
           "Guarde todas as conversas e comprovantes",
@@ -198,7 +198,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se digitou dados bancários, avise o banco imediatamente, bloqueie cartões e troque as senhas",
           "Troque as senhas de e-mail e redes sociais que possam ter sido expostas",
@@ -225,7 +225,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Ligue para o banco pelo canal oficial e bloqueie cartões, senhas e acessos",
           "Se fez Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
@@ -251,7 +251,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Bloqueie o cartão imediatamente pelo app ou pela central oficial",
           "Conteste com o banco as transações que não reconhecer",
@@ -277,7 +277,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Interrompa os pagamentos imediatamente",
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
@@ -304,7 +304,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado com o anúncio, as conversas e os comprovantes",
@@ -329,7 +329,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado com prints do site e comprovantes",
@@ -355,7 +355,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se pagou com cartão, avise o banco, bloqueie o cartão e conteste a compra",
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
@@ -381,7 +381,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se informou dados de cartão, avise o banco e bloqueie o cartão",
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
@@ -407,7 +407,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se transferiu dinheiro, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
           "Denuncie o perfil falso como “fingindo ser outra pessoa”",
@@ -432,7 +432,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se perdeu o acesso à conta, use instagram.com/hacked para recuperá-la",
           "Avise seus seguidores por outros canais que a conta foi invadida",
@@ -458,7 +458,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Troque a senha imediatamente e ative a autenticação de dois fatores",
           "Se perdeu o acesso, recupere a conta em instagram.com/hacked",
@@ -484,7 +484,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Não faça novos depósitos, mesmo que prometam liberar o saque",
           "Se pagou por Pix, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
@@ -511,7 +511,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Em caso de perigo, ligue imediatamente para a polícia (190)",
           "Denuncie o ocorrido pelo próprio aplicativo de transporte",
@@ -537,7 +537,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Não pague: o pagamento geralmente aumenta as exigências",
           "Interrompa o contato, mas guarde prints das mensagens, perfis e números antes de bloquear",
@@ -562,7 +562,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Afaste-se e ligue para a polícia (190)",
           "Se fez transferência, avise o banco imediatamente",
@@ -586,7 +586,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Se transferiu, peça ao seu banco a devolução pelo MED (Mecanismo Especial de Devolução do Pix), usando o botão de contestação no app ou a central de atendimento, o quanto antes",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado",
@@ -610,7 +610,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Avise o banco e confirme se o depósito foi realmente compensado",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado com o anúncio, as conversas e o comprovante falso",
@@ -635,7 +635,7 @@ export const golpesData: Golpe[] = [
         ]
       },
       {
-        title: "O que Fazer?",
+        title: "Como Resolver?",
         description: [
           "Não pague valores abusivos sob pressão; se se sentir ameaçado, ligue para a polícia (190)",
           "Registre um boletim de ocorrência, de preferência pela delegacia eletrônica do seu estado com a descrição dos envolvidos e o local",
