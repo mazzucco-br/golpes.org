@@ -54,7 +54,7 @@ git push origin main
 
 ### Passo 1: Habilitar GitHub Actions no Seu Repo
 
-1. Acesse: `https://github.com/seu-usuario/golpes.org-dev/settings/pages`
+1. Acesse: `https://github.com/mazzucco-br/golpes.org/settings/pages`
 2. Em **Build and deployment** > **Source**
 3. Selecione **GitHub Actions** (não "Deploy from a branch")
 4. Salvar
@@ -71,7 +71,7 @@ git push origin main
 
 ### Passo 3: Verificar Deploy
 
-1. Vá em: `https://github.com/seu-usuario/golpes.org-dev/actions`
+1. Vá em: `https://github.com/mazzucco-br/golpes.org/actions`
 2. Veja o workflow "Deploy to GitHub Pages" rodando
 3. Aguarde o ✅ verde
 4. Acesse seu site: `https://golpes.org`
@@ -105,7 +105,7 @@ git push origin main
 ## 📁 Estrutura de Arquivos
 
 ```
-golpes.org-dev/
+golpes.org/
 ├── .github/
 │   ├── workflows/
 │   │   └── deploy.yml          ⭐ Workflow de deploy automático
@@ -125,7 +125,7 @@ golpes.org-dev/
 
 ### Ver Workflows Rodando
 ```
-https://github.com/seu-usuario/golpes.org-dev/actions
+https://github.com/mazzucco-br/golpes.org/actions
 ```
 
 ### Ver Site ao Vivo
