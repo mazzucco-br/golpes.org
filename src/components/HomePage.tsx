@@ -1,12 +1,23 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { AlertTriangle, Search, FileText, Shield, Users, TrendingUp } from 'lucide-react';
+import { AlertTriangle, Search, FileText, Shield, ShieldCheck, LifeBuoy, TrendingUp } from 'lucide-react';
+import { golpesData } from '../data/golpes';
+
+const countTips = (stepTitle: string) =>
+  golpesData.reduce(
+    (total, golpe) =>
+      total +
+      golpe.steps
+        .filter((step) => step.title === stepTitle)
+        .reduce((sum, step) => sum + step.description.length, 0),
+    0,
+  );
 
 export const HomePage: React.FC = () => {
   const stats = [
-    { label: 'Golpes Catalogados', value: '50+', icon: AlertTriangle },
-    { label: 'Pessoas Alertadas', value: '10K+', icon: Users },
-    { label: 'Denúncias Recebidas', value: '500+', icon: FileText },
+    { label: 'Golpes Catalogados', value: golpesData.length, icon: AlertTriangle },
+    { label: 'Dicas de Prevenção', value: countTips('Como Prevenir?'), icon: ShieldCheck },
+    { label: 'Orientações para Vítimas', value: countTips('O que Fazer?'), icon: LifeBuoy },
   ];
 
   return (
@@ -19,7 +30,7 @@ export const HomePage: React.FC = () => {
               Proteja-se contra <span className="text-gray-800">golpes</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-800 max-w-3xl mx-auto">
-              O maior portal brasileiro de prevenção e denúncia de fraudes. 
+              Um portal brasileiro de prevenção e denúncia de fraudes. 
               Conheça os golpes mais comuns e aprenda como se proteger.
             </p>
             
@@ -104,8 +115,8 @@ export const HomePage: React.FC = () => {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Pesquise Golpes</h3>
               <p className="text-gray-600">
-                Consulte nossa base de dados com centenas de golpes catalogados e 
-                aprenda como identificá-los.
+                Consulte nossa base de golpes catalogados e aprenda como 
+                identificá-los.
               </p>
             </div>
             

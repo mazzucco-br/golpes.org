@@ -22,7 +22,7 @@ Criar uma comunidade segura onde pessoas possam aprender sobre golpes, compartil
 - 📝 **Sistema de Denúncias**: Formulário para reportar novos golpes
 - 🛡️ **Guias de Prevenção**: Orientações passo a passo sobre como se proteger
 - ⚠️ **Alertas em Tempo Real**: Informações sobre golpes em alta
-- 📊 **Estatísticas**: Dados sobre golpes catalogados e denúncias recebidas
+- 📊 **Estatísticas**: Números calculados da base de golpes (golpes catalogados, dicas de prevenção e orientações para vítimas)
 - 🔗 **Links Úteis**: Acesso direto a canais oficiais de denúncia (Procon, Banco Central, Polícia)
 
 ## 🚀 Tecnologias
@@ -56,8 +56,8 @@ Criar uma comunidade segura onde pessoas possam aprender sobre golpes, compartil
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/yourusername/golpes.org-dev.git
-cd golpes.org-dev
+git clone https://github.com/mazzucco-br/golpes.org.git
+cd golpes.org
 ```
 
 2. **Instale as dependências**
@@ -91,7 +91,7 @@ http://localhost:5173
 ## 📁 Estrutura do Projeto
 
 ```
-golpes.org-dev/
+golpes.org/
 ├── src/
 │   ├── components/           # Componentes React
 │   │   ├── HomePage.tsx      # Página inicial com estatísticas e CTAs
@@ -124,7 +124,7 @@ golpes.org-dev/
 ### HomePage
 Página inicial com:
 - Hero section com CTAs principais
-- Estatísticas do portal (golpes catalogados, pessoas alertadas, denúncias)
+- Estatísticas calculadas de `src/data/golpes.ts` (golpes catalogados, dicas de prevenção, orientações para vítimas)
 - Seção de alertas sobre golpes em alta
 - Como funciona o portal
 
